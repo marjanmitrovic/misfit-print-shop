@@ -16,6 +16,10 @@ const photoProducts=[
 {file:'product-zivot-zuby-cs.png',name:'Život je krátký, usmívej se, než budeš mít zuby v kelímku',cat:'people',market:'cs'},
 {file:'product-kafe-problem-cs.png',name:'Nemám problém s kafem, problém je, když dojde',cat:'people',market:'cs'}
 ];
+photoProducts.push(
+{file:'product-flojd-nacionalna-klasa.png',name:'Flojd – Pa sve me ovde boli...',cat:'people',market:'both'},
+{file:'product-majstor-zile-djunta.png',name:'Majstor Žile – Đunta sa sitnim nutom',cat:'people',market:'both'}
+);
 const cleanName=f=>f.replace(/\.png$/i,'').replace(/\(1\)$/,' — Variant 2').replace(/\b(design|graphic|poster|mockup|in bold typography)\b/gi,'').replace(/\s+/g,' ').trim().replace(/^./,c=>c.toUpperCase());
 const category=f=>/referee/i.test(f)?'ref':/AI |gaming|brain|Question/i.test(f)?'ai':/people|sarcas|anti-social|normal|cat|Hlavně|fer|review/i.test(f)?'people':'mind';
 const catalogProducts=[
@@ -33,7 +37,7 @@ const approvedPrintIds=new Set([
   30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51
 ]);
 const approvedCatalog=catalogProducts.filter(p=>p.photo||approvedPrintIds.has(p.id));
-const products=[...approvedCatalog.slice(-4),...approvedCatalog.slice(0,-4)];
+const products=[...approvedCatalog.slice(-2),...approvedCatalog.slice(0,-2)];
 const colors={black:'#151515',white:'#eee',gray:'#777a7d',navy:'#1d2940',burgundy:'#6f2638',olive:'#596044'};
 const modelImages={black:'assets/models/black.png',white:'assets/models/white-female.png',gray:'assets/models/gray-female.png',navy:'assets/models/navy.png',burgundy:'assets/models/burgundy-female.png',olive:'assets/models/olive.png'};
 const mockupProfiles={black:'male',white:'female white-shirt',gray:'female light-shirt',navy:'male',burgundy:'female',olive:'male'};
@@ -47,7 +51,9 @@ const photoColors={
 'product-rad-disciplina-uspeh.png':['black'],
 'product-fudbal-strast-sudjenje-cast.png':['black'],
 'product-zivot-zuby-cs.png':['black'],
-'product-kafe-problem-cs.png':['black']
+'product-kafe-problem-cs.png':['black'],
+'product-flojd-nacionalna-klasa.png':['black'],
+'product-majstor-zile-djunta.png':['black']
 };
 // Light-shirt PNGs contain damaged filled letter counters. Layered prints are black-shirt only.
 const availableColors=p=>p.photo?(photoColors[p.file]||['black']):['black'];
