@@ -17,8 +17,8 @@ const photoProducts=[
 {file:'product-kafe-problem-cs.png',name:'Nemám problém s kafem, problém je, když dojde',cat:'people',market:'cs'}
 ];
 photoProducts.push(
-{file:'product-flojd-nacionalna-klasa.png',name:'Flojd – Pa sve me ovde boli...',cat:'people',market:'both'},
-{file:'product-majstor-zile-djunta.png',name:'Majstor Žile – Đunta sa sitnim nutom',cat:'people',market:'both'}
+{file:'product-flojd-nacionalna-klasa.webp',name:'Flojd – Pa sve me ovde boli...',cat:'people',market:'both'},
+{file:'product-majstor-zile-djunta.webp',name:'Majstor Žile – Đunta sa sitnim nutom',cat:'people',market:'both'}
 );
 const cleanName=f=>f.replace(/\.png$/i,'').replace(/\(1\)$/,' — Variant 2').replace(/\b(design|graphic|poster|mockup|in bold typography)\b/gi,'').replace(/\s+/g,' ').trim().replace(/^./,c=>c.toUpperCase());
 const category=f=>/referee/i.test(f)?'ref':/AI |gaming|brain|Question/i.test(f)?'ai':/people|sarcas|anti-social|normal|cat|Hlavně|fer|review/i.test(f)?'people':'mind';
@@ -52,8 +52,8 @@ const photoColors={
 'product-fudbal-strast-sudjenje-cast.png':['black'],
 'product-zivot-zuby-cs.png':['black'],
 'product-kafe-problem-cs.png':['black'],
-'product-flojd-nacionalna-klasa.png':['black'],
-'product-majstor-zile-djunta.png':['black']
+'product-flojd-nacionalna-klasa.webp':['black'],
+'product-majstor-zile-djunta.webp':['black']
 };
 // Light-shirt PNGs contain damaged filled letter counters. Layered prints are black-shirt only.
 const availableColors=p=>p.photo?(photoColors[p.file]||['black']):['black'];
